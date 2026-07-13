@@ -1,0 +1,266 @@
+{
+  "cases": [
+    {
+      "question": "What was Apple's interest and dividend income in fiscal year 2020?",
+      "reference_answer": "$3,763 million",
+      "ground_truth_chunk_id": "AAPL_2020_item1a_e0312_1056",
+      "case_type": "positive",
+      "answer_location": "table",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2020
+        }
+      }
+    },
+    {
+      "question": "What was Apple's net income for fiscal year 2022?",
+      "reference_answer": "$99,803",
+      "ground_truth_chunk_id": "AAPL_2022_item8_e0448_1444",
+      "case_type": "positive",
+      "answer_location": "table",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2022
+        }
+      }
+    },
+    {
+      "question": "For AAPL in fiscal year 2022, what was the total number of shares purchased as part of publicly announced plans or programs during the period from July 31, 2022 to August 27, 2022?",
+      "reference_answer": "54,669",
+      "ground_truth_chunk_id": "AAPL_2022_item5_e0260_0817",
+      "case_type": "positive",
+      "answer_location": "table",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2022
+        }
+      }
+    },
+    {
+      "question": "What was the cumulative total shareholder return for Apple Inc. for the fiscal year ended September 2021, assuming $100 invested on September 2016?",
+      "reference_answer": "$556",
+      "ground_truth_chunk_id": "AAPL_2021_item5_e0266_0841",
+      "case_type": "positive",
+      "answer_location": "table",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2021
+        }
+      }
+    },
+    {
+      "question": "What were Apple's total net sales in fiscal year 2020?",
+      "reference_answer": "$274,515",
+      "ground_truth_chunk_id": "AAPL_2020_item8_e0664_2092",
+      "case_type": "positive",
+      "answer_location": "table",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2020
+        }
+      }
+    },
+    {
+      "question": "What was the total long-lived assets for AAPL in fiscal year 2024?",
+      "reference_answer": "$45,680",
+      "ground_truth_chunk_id": "AAPL_2024_item8_e0606_1639",
+      "case_type": "positive",
+      "answer_location": "table",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2024
+        }
+      }
+    },
+    {
+      "question": "In AAPL's fiscal year 2020 10-K, what types of claims does the company face relating to its cellular-enabled products?",
+      "reference_answer": "The company faces patent claims relating to its cellular-enabled products.",
+      "ground_truth_chunk_id": "AAPL_2020_item1a_e0155_0450",
+      "case_type": "positive",
+      "answer_location": "narrative",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2020
+        }
+      }
+    },
+    {
+      "question": "What was the total amount of cash, cash equivalents, and unrestricted marketable securities held by AAPL as of September 25, 2021?",
+      "reference_answer": "$172.6 billion",
+      "ground_truth_chunk_id": "AAPL_2021_item1a_e0339_1136",
+      "case_type": "positive",
+      "answer_location": "narrative",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2021
+        }
+      }
+    },
+    {
+      "question": "According to AAPL's fiscal year 2024 10-K, what are two potential consequences if the company fails to follow payment card industry data security standards?",
+      "reference_answer": "The company could experience a significant increase in payment card transaction costs or lose the ability to process payment cards.",
+      "ground_truth_chunk_id": "AAPL_2024_item7_e0219_0682",
+      "case_type": "positive",
+      "answer_location": "narrative",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2024
+        }
+      }
+    },
+    {
+      "question": "In fiscal year 2020, what percentage of total vendor non-trade receivables did the two largest vendors of AAPL represent?",
+      "reference_answer": "57% and 11%",
+      "ground_truth_chunk_id": "AAPL_2020_item8_e0542_1751",
+      "case_type": "positive",
+      "answer_location": "narrative",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2020
+        }
+      }
+    },
+    {
+      "question": "What are the reportable segments of Apple Inc. for fiscal year 2022?",
+      "reference_answer": "The reportable segments consist of the Americas, Europe, Greater China, Japan, and Rest of Asia Pacific.",
+      "ground_truth_chunk_id": "AAPL_2022_item8_e0336_1134",
+      "case_type": "positive",
+      "answer_location": "narrative",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2022
+        }
+      }
+    },
+    {
+      "question": "As of October 14, 2022, how many shares of common stock were issued and outstanding for AAPL (fiscal year 2022)?",
+      "reference_answer": "15,908,118,000 shares",
+      "ground_truth_chunk_id": "AAPL_2022_unknown_e0033_0028",
+      "case_type": "positive",
+      "answer_location": "narrative",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2022
+        }
+      }
+    },
+    {
+      "question": "For AAPL's fiscal year 2023, what financial instruments does the company use to manage interest rate risk on certain U.S. dollar-denominated fixed-rate notes?",
+      "reference_answer": "Interest rate swaps.",
+      "ground_truth_chunk_id": "AAPL_2023_item8_e0553_1526",
+      "case_type": "positive",
+      "answer_location": "narrative",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2023
+        }
+      }
+    },
+    {
+      "question": "What does AAPL's fiscal year 2024 10-K say about the future trend of gross margins?",
+      "reference_answer": "The Company believes gross margins will be subject to volatility and downward pressure.",
+      "ground_truth_chunk_id": "AAPL_2024_item1a_e0342_1031",
+      "case_type": "positive",
+      "answer_location": "narrative",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2024
+        }
+      }
+    },
+    {
+      "question": "What was the total amount funded into escrow by AAPL in fiscal year 2020 in connection with the State Aid Decision?",
+      "reference_answer": "\u20ac14.1 billion (\u20ac12.9 billion plus \u20ac1.2 billion interest)",
+      "ground_truth_chunk_id": "AAPL_2020_item8_e0335_1124",
+      "case_type": "positive",
+      "answer_location": "narrative",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2020
+        }
+      }
+    },
+    {
+      "question": "For AAPL's fiscal year 2022, which product categories contributed to the increase in Wearables, Home and Accessories net sales?",
+      "reference_answer": "Higher net sales of Apple Watch and AirPods.",
+      "ground_truth_chunk_id": "AAPL_2022_item8_e0311_0967",
+      "case_type": "positive",
+      "answer_location": "narrative",
+      "expected_has_answer": true,
+      "filters": {
+        "fiscal_year": {
+          "$eq": 2022
+        }
+      }
+    },
+    {
+      "question": "What was the total amount of cash, cash equivalents, and unrestricted marketable securities held by AAPL as of September 25, 2027?",
+      "reference_answer": "Cannot be answered \u2014 fiscal 2027 is outside the 2020\u20132024 corpus.",
+      "ground_truth_chunk_id": "",
+      "case_type": "negative",
+      "answer_location": "none",
+      "expected_has_answer": false,
+      "filters": null
+    },
+    {
+      "question": "In fiscal year 2027, what percentage of total vendor non-trade receivables did the two largest vendors of AAPL represent?",
+      "reference_answer": "Cannot be answered \u2014 fiscal 2027 is outside the 2020\u20132024 corpus.",
+      "ground_truth_chunk_id": "",
+      "case_type": "negative",
+      "answer_location": "none",
+      "expected_has_answer": false,
+      "filters": null
+    },
+    {
+      "question": "What are the reportable segments of Apple Inc. for fiscal year 2027?",
+      "reference_answer": "Cannot be answered \u2014 fiscal 2027 is outside the 2020\u20132024 corpus.",
+      "ground_truth_chunk_id": "",
+      "case_type": "negative",
+      "answer_location": "none",
+      "expected_has_answer": false,
+      "filters": null
+    },
+    {
+      "question": "For AAPL in fiscal year 2027, what was the total number of shares purchased as part of publicly announced plans or programs during the period from July 31, 2022 to August 27, 2022?",
+      "reference_answer": "Cannot be answered \u2014 fiscal 2027 is outside the 2020\u20132024 corpus.",
+      "ground_truth_chunk_id": "",
+      "case_type": "negative",
+      "answer_location": "none",
+      "expected_has_answer": false,
+      "filters": null
+    },
+    {
+      "question": "What was the cumulative total shareholder return for Apple Inc. for the fiscal year ended September 2027, assuming $100 invested on September 2016?",
+      "reference_answer": "Cannot be answered \u2014 fiscal 2027 is outside the 2020\u20132024 corpus.",
+      "ground_truth_chunk_id": "",
+      "case_type": "negative",
+      "answer_location": "none",
+      "expected_has_answer": false,
+      "filters": null
+    },
+    {
+      "question": "In AAPL's fiscal year 2027 10-K, what types of claims does the company face relating to its cellular-enabled products?",
+      "reference_answer": "Cannot be answered \u2014 fiscal 2027 is outside the 2020\u20132024 corpus.",
+      "ground_truth_chunk_id": "",
+      "case_type": "negative",
+      "answer_location": "none",
+      "expected_has_answer": false,
+      "filters": null
+    }
+  ]
+}

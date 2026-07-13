@@ -1,0 +1,44 @@
+/* Design tokens — ported from the original mockup's color/spacing system. */
+:root {
+  --ink: #0E141F;
+  --paper: #FFFFFF;
+  --paper-dim: #F6F7F9;
+  --line: #E3E6EB;
+  --text: #12161F;
+  --text-dim: #5B6472;
+  --text-faint: #8A93A3;
+  --ledger: #1B5E4F;
+  --ledger-soft: #E7F1EE;
+  --ledger-deep: #123F35;
+  --amber-soft: rgba(240, 182, 64, 0.28);
+  --amber-line: #C88B1C;
+  --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: 'IBM Plex Mono', 'SF Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--sans);
+  color: var(--text);
+  background: var(--paper-dim);
+  overflow: hidden;
+}
+
+/* The 3-column shell: left nav | middle chat | right source viewer.
+   This is the direct equivalent of the mockup's `.app` grid. */
+.app {
+  display: grid;
+  grid-template-columns: 240px 1fr 1fr;
+  height: 100vh;
+}

@@ -1,0 +1,20 @@
+database/state.db
+data/raw/
+logs/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.venv/           # project virtual environment, not committed to git
+models/          # downloaded embedding models (~1.3GB each), not committed to git
+data/chunks/     # generated chunks, reproducible from parsed data
+data/chroma_db/  # ChromaDB vector store, reproducible from chunks
+data/parsed/     # generated parsed elements, reproducible from raw data
+.pytest_cache/
+tempCodeRunnerFile.python
+
+# frontend (Vite + React)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
